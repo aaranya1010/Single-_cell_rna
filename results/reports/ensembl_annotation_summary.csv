@@ -1,0 +1,7 @@
+validated_category,decision,gene_count
+Cytosolic ribosomal protein,Review for removal,101
+Mitochondrial protein-coding gene,Review for removal,13
+Mitochondrial ribosomal protein,Review for removal,78
+Other,Retain,31859
+Pseudogene,Retain pending review,313
+Unmapped or review,Do not remove,1174

@@ -1,0 +1,167 @@
+gene_id,input_gene_symbol,gene_biotype,description,review_decision,removal_stage
+ENSG00000116251,RPL22,protein_coding,ribosomal protein L22 [Source:HGNC Symbol;Acc:HGNC:10315],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000142676,RPL11,protein_coding,ribosomal protein L11 [Source:HGNC Symbol;Acc:HGNC:10301],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000142937,RPS8,protein_coding,ribosomal protein S8 [Source:HGNC Symbol;Acc:HGNC:10441],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000122406,RPL5,protein_coding,ribosomal protein L5 [Source:HGNC Symbol;Acc:HGNC:10360],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000177954,RPS27,protein_coding,ribosomal protein S27 [Source:HGNC Symbol;Acc:HGNC:10416],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000171863,RPS7,protein_coding,ribosomal protein S7 [Source:HGNC Symbol;Acc:HGNC:10440],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000143947,RPS27A,protein_coding,ribosomal protein S27a [Source:HGNC Symbol;Acc:HGNC:10417],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000071082,RPL31,protein_coding,ribosomal protein L31 [Source:HGNC Symbol;Acc:HGNC:10334],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000197756,RPL37A,protein_coding,ribosomal protein L37a [Source:HGNC Symbol;Acc:HGNC:10348],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000144713,RPL32,protein_coding,ribosomal protein L32 [Source:HGNC Symbol;Acc:HGNC:10336],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000174748,RPL15,protein_coding,ribosomal protein L15 [Source:HGNC Symbol;Acc:HGNC:10306],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000168028,RPSA,protein_coding,ribosomal protein SA [Source:HGNC Symbol;Acc:HGNC:6502],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000188846,RPL14,protein_coding,ribosomal protein L14 [Source:HGNC Symbol;Acc:HGNC:10305],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000162244,RPL29,protein_coding,ribosomal protein L29 [Source:HGNC Symbol;Acc:HGNC:10331],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000114391,RPL24,protein_coding,ribosomal protein L24 [Source:HGNC Symbol;Acc:HGNC:10325],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000163584,RPL22L1,protein_coding,ribosomal protein L22 like 1 [Source:HGNC Symbol;Acc:HGNC:27610],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000163923,RPL39L,protein_coding,ribosomal protein L39 like [Source:HGNC Symbol;Acc:HGNC:17094],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000182899,RPL35A,protein_coding,ribosomal protein L35a [Source:HGNC Symbol;Acc:HGNC:10345],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000163682,RPL9,protein_coding,ribosomal protein L9 [Source:HGNC Symbol;Acc:HGNC:10369],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000109475,RPL34,protein_coding,ribosomal protein L34 [Source:HGNC Symbol;Acc:HGNC:10340],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000145425,RPS3A,protein_coding,ribosomal protein S3A [Source:HGNC Symbol;Acc:HGNC:10421],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000145592,RPL37,protein_coding,ribosomal protein L37 [Source:HGNC Symbol;Acc:HGNC:10347],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000186468,RPS23,protein_coding,ribosomal protein S23 [Source:HGNC Symbol;Acc:HGNC:10410],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000164587,RPS14,protein_coding,ribosomal protein S14 [Source:HGNC Symbol;Acc:HGNC:10387],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000037241,RPL26L1,protein_coding,ribosomal protein L26 like 1 [Source:HGNC Symbol;Acc:HGNC:17050],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000231500,RPS18,protein_coding,ribosomal protein S18 [Source:HGNC Symbol;Acc:HGNC:10401],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000124614,RPS10,protein_coding,ribosomal protein S10 [Source:HGNC Symbol;Acc:HGNC:10383],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000198755,RPL10A,protein_coding,ribosomal protein L10a [Source:HGNC Symbol;Acc:HGNC:10299],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000146223,RPL7L1,protein_coding,ribosomal protein L7 like 1 [Source:HGNC Symbol;Acc:HGNC:21370],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000112306,RPS12,protein_coding,ribosomal protein S12 [Source:HGNC Symbol;Acc:HGNC:10385],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000198034,RPS4X,protein_coding,ribosomal protein S4 X-linked [Source:HGNC Symbol;Acc:HGNC:10424],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000241343,RPL36A,protein_coding,ribosomal protein L36a [Source:HGNC Symbol;Acc:HGNC:10359],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000198918,RPL39,protein_coding,ribosomal protein L39 [Source:HGNC Symbol;Acc:HGNC:10350],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000147403,RPL10,protein_coding,ribosomal protein L10 [Source:HGNC Symbol;Acc:HGNC:10298],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000008988,RPS20,protein_coding,ribosomal protein S20 [Source:HGNC Symbol;Acc:HGNC:10405],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000147604,RPL7,protein_coding,ribosomal protein L7 [Source:HGNC Symbol;Acc:HGNC:10363],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000156482,RPL30,protein_coding,ribosomal protein L30 [Source:HGNC Symbol;Acc:HGNC:10333],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000161016,RPL8,protein_coding,ribosomal protein L8 [Source:HGNC Symbol;Acc:HGNC:10368],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000137154,RPS6,protein_coding,ribosomal protein S6 [Source:HGNC Symbol;Acc:HGNC:10429],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000136942,RPL35,protein_coding,ribosomal protein L35 [Source:HGNC Symbol;Acc:HGNC:10344],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000197958,RPL12,protein_coding,ribosomal protein L12 [Source:HGNC Symbol;Acc:HGNC:10302],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000148303,RPL7A,protein_coding,ribosomal protein L7a [Source:HGNC Symbol;Acc:HGNC:10364],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000177600,RPLP2,protein_coding,ribosomal protein lateral stalk subunit P2 [Source:HGNC Symbol;Acc:HGNC:10377],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000166441,RPL27A,protein_coding,ribosomal protein L27a [Source:HGNC Symbol;Acc:HGNC:10329],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000110700,RPS13,protein_coding,ribosomal protein S13 [Source:HGNC Symbol;Acc:HGNC:10386],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000149806,FAU,protein_coding,FAU ubiquitin like and ribosomal protein S30 fusion [Source:HGNC Symbol;Acc:HGNC:3597],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000149273,RPS3,protein_coding,ribosomal protein S3 [Source:HGNC Symbol;Acc:HGNC:10420],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000118181,RPS25,protein_coding,ribosomal protein S25 [Source:HGNC Symbol;Acc:HGNC:10413],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000138326,RPS24,protein_coding,ribosomal protein S24 [Source:HGNC Symbol;Acc:HGNC:10411],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000197728,RPS26,protein_coding,ribosomal protein S26 [Source:HGNC Symbol;Acc:HGNC:10414],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000229117,RPL41,protein_coding,ribosomal protein L41 [Source:HGNC Symbol;Acc:HGNC:10354],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000089009,RPL6,protein_coding,ribosomal protein L6 [Source:HGNC Symbol;Acc:HGNC:10362],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000089157,RPLP0,protein_coding,ribosomal protein lateral stalk subunit P0 [Source:HGNC Symbol;Acc:HGNC:10371],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000122026,RPL21,protein_coding,ribosomal protein L21 [Source:HGNC Symbol;Acc:HGNC:10313],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000165496,RPL10L,protein_coding,ribosomal protein L10 like [Source:HGNC Symbol;Acc:HGNC:17976],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000213741,RPS29,protein_coding,ribosomal protein S29 [Source:HGNC Symbol;Acc:HGNC:10419],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000165502,RPL36AL,protein_coding,ribosomal protein L36a like [Source:HGNC Symbol;Acc:HGNC:10346],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000185088,RPS27L,protein_coding,ribosomal protein S27 like [Source:HGNC Symbol;Acc:HGNC:18476],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000174444,RPL4,protein_coding,ribosomal protein L4 [Source:HGNC Symbol;Acc:HGNC:10353],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000137818,RPLP1,protein_coding,ribosomal protein lateral stalk subunit P1 [Source:HGNC Symbol;Acc:HGNC:10372],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000182774,RPS17,protein_coding,ribosomal protein S17 [Source:HGNC Symbol;Acc:HGNC:10397],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000140986,RPL3L,protein_coding,ribosomal protein L3 like [Source:HGNC Symbol;Acc:HGNC:10351],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000140988,RPS2,protein_coding,ribosomal protein S2 [Source:HGNC Symbol;Acc:HGNC:10404],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000134419,RPS15A,protein_coding,ribosomal protein S15a [Source:HGNC Symbol;Acc:HGNC:10389],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000167526,RPL13,protein_coding,ribosomal protein L13 [Source:HGNC Symbol;Acc:HGNC:10303],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000161970,RPL26,protein_coding,ribosomal protein L26 [Source:HGNC Symbol;Acc:HGNC:10327],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000198242,RPL23A,protein_coding,ribosomal protein L23a [Source:HGNC Symbol;Acc:HGNC:10317],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000125691,RPL23,protein_coding,ribosomal protein L23 [Source:HGNC Symbol;Acc:HGNC:10316],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000108298,RPL19,protein_coding,ribosomal protein L19 [Source:HGNC Symbol;Acc:HGNC:10312],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000131469,RPL27,protein_coding,ribosomal protein L27 [Source:HGNC Symbol;Acc:HGNC:10328],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000172809,RPL38,protein_coding,ribosomal protein L38 [Source:HGNC Symbol;Acc:HGNC:10349],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000265681,RPL17,protein_coding,ribosomal protein L17 [Source:HGNC Symbol;Acc:HGNC:10307],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000171858,RPS21,protein_coding,ribosomal protein S21 [Source:HGNC Symbol;Acc:HGNC:10409],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000115268,RPS15,protein_coding,ribosomal protein S15 [Source:HGNC Symbol;Acc:HGNC:10388],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000130255,RPL36,protein_coding,ribosomal protein L36 [Source:HGNC Symbol;Acc:HGNC:13631],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000233927,RPS28,protein_coding,ribosomal protein S28 [Source:HGNC Symbol;Acc:HGNC:10418],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000105640,RPL18A,protein_coding,ribosomal protein L18a [Source:HGNC Symbol;Acc:HGNC:10311],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000221983,UBA52,protein_coding,ubiquitin A-52 residue ribosomal protein fusion product 1 [Source:HGNC Symbol;Acc:HGNC:12458],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000105193,RPS16,protein_coding,ribosomal protein S16 [Source:HGNC Symbol;Acc:HGNC:10396],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000105372,RPS19,protein_coding,ribosomal protein S19 [Source:HGNC Symbol;Acc:HGNC:10402],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000063177,RPL18,protein_coding,ribosomal protein L18 [Source:HGNC Symbol;Acc:HGNC:10310],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000142541,RPL13A,protein_coding,ribosomal protein L13a [Source:HGNC Symbol;Acc:HGNC:10304],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000142534,RPS11,protein_coding,ribosomal protein S11 [Source:HGNC Symbol;Acc:HGNC:10384],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000170889,RPS9,protein_coding,ribosomal protein S9 [Source:HGNC Symbol;Acc:HGNC:10442],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000108107,RPL28,protein_coding,ribosomal protein L28 [Source:HGNC Symbol;Acc:HGNC:10330],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000083845,RPS5,protein_coding,ribosomal protein S5 [Source:HGNC Symbol;Acc:HGNC:10426],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000129824,RPS4Y1,protein_coding,ribosomal protein S4 Y-linked 1 [Source:HGNC Symbol;Acc:HGNC:10425],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000280969,RPS4Y2,protein_coding,ribosomal protein S4 Y-linked 2 [Source:HGNC Symbol;Acc:HGNC:18501],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000100316,RPL3,protein_coding,ribosomal protein L3 [Source:HGNC Symbol;Acc:HGNC:10332],Candidate for ribosomal gene removal,Ribosomal gene removal
+ENSG00000242485,MRPL20,protein_coding,mitochondrial ribosomal protein L20 [Source:HGNC Symbol;Acc:HGNC:14478],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000116898,MRPS15,protein_coding,mitochondrial ribosomal protein S15 [Source:HGNC Symbol;Acc:HGNC:14504],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000116221,MRPL37,protein_coding,mitochondrial ribosomal protein L37 [Source:HGNC Symbol;Acc:HGNC:14034],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000266472,MRPS21,protein_coding,mitochondrial ribosomal protein S21 [Source:HGNC Symbol;Acc:HGNC:14046],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000143436,MRPL9,protein_coding,mitochondrial ribosomal protein L9 [Source:HGNC Symbol;Acc:HGNC:14277],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000143314,MRPL24,protein_coding,mitochondrial ribosomal protein L24 [Source:HGNC Symbol;Acc:HGNC:14037],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000120333,MRPS14,protein_coding,mitochondrial ribosomal protein S14 [Source:HGNC Symbol;Acc:HGNC:14049],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000162910,MRPL55,protein_coding,mitochondrial ribosomal protein L55 [Source:HGNC Symbol;Acc:HGNC:16686],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000243147,MRPL33,protein_coding,mitochondrial ribosomal protein L33 [Source:HGNC Symbol;Acc:HGNC:14487],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000204822,MRPL53,protein_coding,mitochondrial ribosomal protein L53 [Source:HGNC Symbol;Acc:HGNC:16684],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000115364,MRPL19,protein_coding,mitochondrial ribosomal protein L19 [Source:HGNC Symbol;Acc:HGNC:14052],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000132313,MRPL35,protein_coding,mitochondrial ribosomal protein L35 [Source:HGNC Symbol;Acc:HGNC:14489],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000144029,MRPS5,protein_coding,mitochondrial ribosomal protein S5 [Source:HGNC Symbol;Acc:HGNC:14498],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000185414,MRPL30,protein_coding,mitochondrial ribosomal protein L30 [Source:HGNC Symbol;Acc:HGNC:14036],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000135972,MRPS9,protein_coding,mitochondrial ribosomal protein S9 [Source:HGNC Symbol;Acc:HGNC:14501],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000135900,MRPL44,protein_coding,mitochondrial ribosomal protein L44 [Source:HGNC Symbol;Acc:HGNC:16650],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000131368,MRPS25,protein_coding,mitochondrial ribosomal protein S25 [Source:HGNC Symbol;Acc:HGNC:14511],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000114686,MRPL3,protein_coding,mitochondrial ribosomal protein L3 [Source:HGNC Symbol;Acc:HGNC:10379],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000175110,MRPS22,protein_coding,mitochondrial ribosomal protein S22 [Source:HGNC Symbol;Acc:HGNC:14508],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000136522,MRPL47,protein_coding,mitochondrial ribosomal protein L47 [Source:HGNC Symbol;Acc:HGNC:16652],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000169288,MRPL1,protein_coding,mitochondrial ribosomal protein L1 [Source:HGNC Symbol;Acc:HGNC:14275],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000163319,MRPS18C,protein_coding,mitochondrial ribosomal protein S18C [Source:HGNC Symbol;Acc:HGNC:16633],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000171421,MRPL36,protein_coding,mitochondrial ribosomal protein L36 [Source:HGNC Symbol;Acc:HGNC:14490],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000112996,MRPS30,protein_coding,mitochondrial ribosomal protein S30 [Source:HGNC Symbol;Acc:HGNC:8769],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000113048,MRPS27,protein_coding,mitochondrial ribosomal protein S27 [Source:HGNC Symbol;Acc:HGNC:14512],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000082515,MRPL22,protein_coding,mitochondrial ribosomal protein L22 [Source:HGNC Symbol;Acc:HGNC:14480],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000204568,MRPS18B,protein_coding,mitochondrial ribosomal protein S18B [Source:HGNC Symbol;Acc:HGNC:14516],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000048544,MRPS10,protein_coding,mitochondrial ribosomal protein S10 [Source:HGNC Symbol;Acc:HGNC:14502],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000112651,MRPL2,protein_coding,mitochondrial ribosomal protein L2 [Source:HGNC Symbol;Acc:HGNC:14056],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000096080,MRPS18A,protein_coding,mitochondrial ribosomal protein S18A [Source:HGNC Symbol;Acc:HGNC:14515],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000180992,MRPL14,protein_coding,mitochondrial ribosomal protein L14 [Source:HGNC Symbol;Acc:HGNC:14279],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000112110,MRPL18,protein_coding,mitochondrial ribosomal protein L18 [Source:HGNC Symbol;Acc:HGNC:14477],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000106591,MRPL32,protein_coding,mitochondrial ribosomal protein L32 [Source:HGNC Symbol;Acc:HGNC:14035],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000062582,MRPS24,protein_coding,mitochondrial ribosomal protein S24 [Source:HGNC Symbol;Acc:HGNC:14510],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000239789,MRPS17,protein_coding,mitochondrial ribosomal protein S17 [Source:HGNC Symbol;Acc:HGNC:14047],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000090263,MRPS33,protein_coding,mitochondrial ribosomal protein S33 [Source:HGNC Symbol;Acc:HGNC:16634],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000137547,MRPL15,protein_coding,mitochondrial ribosomal protein L15 [Source:HGNC Symbol;Acc:HGNC:14054],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000147586,MRPS28,protein_coding,mitochondrial ribosomal protein S28 [Source:HGNC Symbol;Acc:HGNC:14513],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000172172,MRPL13,protein_coding,mitochondrial ribosomal protein L13 [Source:HGNC Symbol;Acc:HGNC:14278],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000136897,MRPL50,protein_coding,mitochondrial ribosomal protein L50 [Source:HGNC Symbol;Acc:HGNC:16654],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000122140,MRPS2,protein_coding,mitochondrial ribosomal protein S2 [Source:HGNC Symbol;Acc:HGNC:14495],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000182154,MRPL41,protein_coding,mitochondrial ribosomal protein L41 [Source:HGNC Symbol;Acc:HGNC:14492],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000214026,MRPL23,protein_coding,mitochondrial ribosomal protein L23 [Source:HGNC Symbol;Acc:HGNC:10322],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000158042,MRPL17,protein_coding,mitochondrial ribosomal protein L17 [Source:HGNC Symbol;Acc:HGNC:14053],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000166902,MRPL16,protein_coding,mitochondrial ribosomal protein L16 [Source:HGNC Symbol;Acc:HGNC:14476],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000149792,MRPL49,protein_coding,mitochondrial ribosomal protein L49 [Source:HGNC Symbol;Acc:HGNC:1176],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000174547,MRPL11,protein_coding,mitochondrial ribosomal protein L11 [Source:HGNC Symbol;Acc:HGNC:14042],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000197345,MRPL21,protein_coding,mitochondrial ribosomal protein L21 [Source:HGNC Symbol;Acc:HGNC:14479],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000175581,MRPL48,protein_coding,mitochondrial ribosomal protein L48 [Source:HGNC Symbol;Acc:HGNC:16653],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000182180,MRPS16,protein_coding,mitochondrial ribosomal protein S16 [Source:HGNC Symbol;Acc:HGNC:14048],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000055950,MRPL43,protein_coding,mitochondrial ribosomal protein L43 [Source:HGNC Symbol;Acc:HGNC:14517],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000111639,MRPL51,protein_coding,mitochondrial ribosomal protein L51 [Source:HGNC Symbol;Acc:HGNC:14044],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000061794,MRPS35,protein_coding,mitochondrial ribosomal protein S35 [Source:HGNC Symbol;Acc:HGNC:16635],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000198015,MRPL42,protein_coding,mitochondrial ribosomal protein L42 [Source:HGNC Symbol;Acc:HGNC:14493],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000173141,MRPL57,protein_coding,mitochondrial ribosomal protein L57 [Source:HGNC Symbol;Acc:HGNC:14514],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000102738,MRPS31,protein_coding,mitochondrial ribosomal protein S31 [Source:HGNC Symbol;Acc:HGNC:16632],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000172590,MRPL52,protein_coding,mitochondrial ribosomal protein L52 [Source:HGNC Symbol;Acc:HGNC:16655],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000259494,MRPL46,protein_coding,mitochondrial ribosomal protein L46 [Source:HGNC Symbol;Acc:HGNC:1192],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000181991,MRPS11,protein_coding,mitochondrial ribosomal protein S11 [Source:HGNC Symbol;Acc:HGNC:14050],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000086504,MRPL28,protein_coding,mitochondrial ribosomal protein L28 [Source:HGNC Symbol;Acc:HGNC:14484],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000074071,MRPS34,protein_coding,mitochondrial ribosomal protein S34 [Source:HGNC Symbol;Acc:HGNC:16618],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000278845,MRPL45,protein_coding,mitochondrial ribosomal protein L45 [Source:HGNC Symbol;Acc:HGNC:16651],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000159111,MRPL10,protein_coding,mitochondrial ribosomal protein L10 [Source:HGNC Symbol;Acc:HGNC:14055],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000108826,MRPL27,protein_coding,mitochondrial ribosomal protein L27 [Source:HGNC Symbol;Acc:HGNC:14483],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000181610,MRPS23,protein_coding,mitochondrial ribosomal protein S23 [Source:HGNC Symbol;Acc:HGNC:14509],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000167862,MRPL58,protein_coding,mitochondrial ribosomal protein L58 [Source:HGNC Symbol;Acc:HGNC:5359],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000125445,MRPS7,protein_coding,mitochondrial ribosomal protein S7 [Source:HGNC Symbol;Acc:HGNC:14499],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000204316,MRPL38,protein_coding,mitochondrial ribosomal protein L38 [Source:HGNC Symbol;Acc:HGNC:14033],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000262814,MRPL12,protein_coding,mitochondrial ribosomal protein L12 [Source:HGNC Symbol;Acc:HGNC:10378],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000125901,MRPS26,protein_coding,mitochondrial ribosomal protein S26 [Source:HGNC Symbol;Acc:HGNC:14045],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000183617,MRPL54,protein_coding,mitochondrial ribosomal protein L54 [Source:HGNC Symbol;Acc:HGNC:16685],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000105364,MRPL4,protein_coding,mitochondrial ribosomal protein L4 [Source:HGNC Symbol;Acc:HGNC:14276],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000130312,MRPL34,protein_coding,mitochondrial ribosomal protein L34 [Source:HGNC Symbol;Acc:HGNC:14488],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000128626,MRPS12,protein_coding,mitochondrial ribosomal protein S12 [Source:HGNC Symbol;Acc:HGNC:10380],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000185608,MRPL40,protein_coding,mitochondrial ribosomal protein L40 [Source:HGNC Symbol;Acc:HGNC:14491],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000154719,MRPL39,protein_coding,mitochondrial ribosomal protein L39 [Source:HGNC Symbol;Acc:HGNC:14027],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal
+ENSG00000243927,MRPS6,protein_coding,mitochondrial ribosomal protein S6 [Source:HGNC Symbol;Acc:HGNC:14051],Candidate for mitochondrial ribosomal gene removal,Ribosomal gene removal

@@ -1,0 +1,5 @@
+,n_genes_by_counts,n_genes_by_counts,n_genes_by_counts,n_genes_by_counts,n_genes_by_counts,n_genes_by_counts,total_counts,total_counts,total_counts,total_counts,total_counts,total_counts,pct_counts_mt,pct_counts_mt,pct_counts_mt,pct_counts_mt,pct_counts_mt,pct_counts_mt,pct_counts_ribo,pct_counts_ribo,pct_counts_ribo,pct_counts_ribo,pct_counts_ribo,pct_counts_ribo
+,count,mean,median,std,min,max,count,mean,median,std,min,max,count,mean,median,std,min,max,count,mean,median,std,min,max
+stage,,,,,,,,,,,,,,,,,,,,,,,,
+Baseline,173197,1977.58207128299,1587.0,1555.6117157703086,37,15175,173197,5343.688274046317,2844.0,11609.859030940848,284,410010,173197,4.039521708357434,1.8421052631578945,7.042884231535135,0.0,93.3702731602994,173197,0.8482550711128919,0.5516395954642966,1.0317449972619608,0.0,29.577464788732392
+Final after doublet removal,144833,2038.73691769141,1723.0,1540.7987622535695,97,15175,144833,5503.507619119952,3123.0,11743.314755095247,284,410010,144833,2.592162234219469,1.455462837182224,2.91490462952303,0.0,21.943048576214405,144833,0.7957540191190531,0.5707762557077625,0.7002199080684375,0.0,6.382978723404255

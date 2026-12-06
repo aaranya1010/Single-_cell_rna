@@ -1,0 +1,46 @@
+{
+    "dataset": "GSE243639",
+    "final_nuclei": 144833,
+    "final_genes": 33359,
+    "checks_passed": 9,
+    "checks_failed": 0,
+    "overall_status": "PASS",
+    "checks": {
+        "Final dimensions": {
+            "status": "PASS",
+            "details": "144,833 nuclei x 33,359 genes"
+        },
+        "All 29 samples represented": {
+            "status": "PASS",
+            "details": "Expected 29 samples, found 29"
+        },
+        "Sample-wise retained counts": {
+            "status": "PASS",
+            "details": "29 of 29 sample counts match"
+        },
+        "No predicted doublets remain": {
+            "status": "PASS",
+            "details": "0 predicted doublets remain"
+        },
+        "Mitochondrial gene removal": {
+            "status": "PASS",
+            "details": "13 reviewed genes, 0 remain"
+        },
+        "Ribosomal gene removal": {
+            "status": "PASS",
+            "details": "166 reviewed genes, 0 remain"
+        },
+        "Raw count matrix": {
+            "status": "PASS",
+            "details": "Nonnegative: True, integer-valued: True"
+        },
+        "Required observation metadata": {
+            "status": "PASS",
+            "details": "Missing columns: []"
+        },
+        "Required reports and figures": {
+            "status": "PASS",
+            "details": "17 of 17 files found. Missing: []"
+        }
+    }
+}

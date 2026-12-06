@@ -1,0 +1,20 @@
+{
+    "project": "GSE243639",
+    "species": "Homo sapiens",
+    "annotation_source": "Ensembl REST API",
+    "lookup_endpoint": "https://rest.ensembl.org/lookup/id",
+    "retrieval_date_utc": "2026-12-03T19:14:57.169420+00:00",
+    "ensembl_release_information": {
+        "releases": [
+            116
+        ]
+    },
+    "input_file": "C:\\Users\\aaran\\OneDrive\\Desktop\\GSE243639_Fresh_Start\\data\\processed\\01_baseline\\GSE243639_baseline.h5ad",
+    "total_nuclei": 173197,
+    "total_genes": 33538,
+    "unique_ensembl_ids_queried": 33538,
+    "mapped_ids": 32364,
+    "unmapped_ids": 1174,
+    "genes_removed": 0,
+    "nuclei_removed": 0
+}

@@ -1,0 +1,14 @@
+gene_id,input_gene_symbol,gene_biotype,description,removal_stage
+ENSG00000198888,MT-ND1,protein_coding,mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 1 [Source:HGNC Symbol;Acc:HGNC:7455],Mitochondrial gene removal
+ENSG00000198763,MT-ND2,protein_coding,mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 2 [Source:HGNC Symbol;Acc:HGNC:7456],Mitochondrial gene removal
+ENSG00000198804,MT-CO1,protein_coding,mitochondrially encoded cytochrome c oxidase I [Source:HGNC Symbol;Acc:HGNC:7419],Mitochondrial gene removal
+ENSG00000198712,MT-CO2,protein_coding,mitochondrially encoded cytochrome c oxidase II [Source:HGNC Symbol;Acc:HGNC:7421],Mitochondrial gene removal
+ENSG00000228253,MT-ATP8,protein_coding,mitochondrially encoded ATP synthase membrane subunit 8 [Source:HGNC Symbol;Acc:HGNC:7415],Mitochondrial gene removal
+ENSG00000198899,MT-ATP6,protein_coding,mitochondrially encoded ATP synthase membrane subunit 6 [Source:HGNC Symbol;Acc:HGNC:7414],Mitochondrial gene removal
+ENSG00000198938,MT-CO3,protein_coding,mitochondrially encoded cytochrome c oxidase III [Source:HGNC Symbol;Acc:HGNC:7422],Mitochondrial gene removal
+ENSG00000198840,MT-ND3,protein_coding,mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 3 [Source:HGNC Symbol;Acc:HGNC:7458],Mitochondrial gene removal
+ENSG00000212907,MT-ND4L,protein_coding,mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 4L [Source:HGNC Symbol;Acc:HGNC:7460],Mitochondrial gene removal
+ENSG00000198886,MT-ND4,protein_coding,mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 4 [Source:HGNC Symbol;Acc:HGNC:7459],Mitochondrial gene removal
+ENSG00000198786,MT-ND5,protein_coding,mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 5 [Source:HGNC Symbol;Acc:HGNC:7461],Mitochondrial gene removal
+ENSG00000198695,MT-ND6,protein_coding,mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 6 [Source:HGNC Symbol;Acc:HGNC:7462],Mitochondrial gene removal
+ENSG00000198727,MT-CYB,protein_coding,mitochondrially encoded cytochrome b [Source:HGNC Symbol;Acc:HGNC:7427],Mitochondrial gene removal
